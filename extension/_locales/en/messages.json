@@ -1,0 +1,1179 @@
+{
+  "ui_obs02_detail_01": {
+    "message": "Job details"
+  },
+  "ui_obs02_detail_02": {
+    "message": "Detail unavailable"
+  },
+  "ui_obs02_detail_03": {
+    "message": "Refresh job details"
+  },
+  "ui_obs02_detail_04": {
+    "message": "Loading job details…"
+  },
+  "ui_obs02_detail_05": {
+    "message": "Details at last observation. Refresh to check again."
+  },
+  "ui_obs02_detail_06": {
+    "message": "Job observation is stale. Refresh details."
+  },
+  "ui_obs02_detail_07": {
+    "message": "Job details are read-only."
+  },
+  "ui_obs02_detail_08": {
+    "message": "Job identifier"
+  },
+  "ui_obs02_detail_09": {
+    "message": "Job state"
+  },
+  "ui_obs02_detail_10": {
+    "message": "Destination association"
+  },
+  "ui_obs02_detail_11": {
+    "message": "Validated job-bound reference"
+  },
+  "ui_obs02_detail_12": {
+    "message": "Worker observation"
+  },
+  "ui_obs02_detail_13": {
+    "message": "Worker generation"
+  },
+  "ui_obs02_detail_14": {
+    "message": "Application delivery status"
+  },
+  "ui_obs02_detail_15": {
+    "message": "Physical file commit"
+  },
+  "ui_obs02_detail_16": {
+    "message": "Physical file not verified"
+  },
+  "ui_obs02_detail_17": {
+    "message": "Advanced job details"
+  },
+  "ui_obs02_detail_18": {
+    "message": "Runtime incarnation"
+  },
+  "ui_obs02_detail_19": {
+    "message": "Destination reference"
+  },
+  "ui_obs02_detail_20": {
+    "message": "Job queued"
+  },
+  "ui_obs02_detail_21": {
+    "message": "Job starting"
+  },
+  "ui_obs02_detail_22": {
+    "message": "Job running"
+  },
+  "ui_obs02_detail_23": {
+    "message": "Job paused"
+  },
+  "ui_obs02_detail_24": {
+    "message": "Job cancellation in progress"
+  },
+  "ui_obs02_detail_25": {
+    "message": "Application reports job completed"
+  },
+  "ui_obs02_detail_26": {
+    "message": "Application reports job failed"
+  },
+  "ui_obs02_detail_27": {
+    "message": "Application reports partial job failure"
+  },
+  "ui_obs02_detail_28": {
+    "message": "Application reports job cancelled"
+  },
+  "ui_obs02_detail_29": {
+    "message": "Job outcome uncertain"
+  },
+  "ui_obs02_detail_30": {
+    "message": "Job unavailable in this profile"
+  },
+  "ui_obs02_detail_31": {
+    "message": "Job state unknown"
+  },
+  "ui_obs02_detail_32": {
+    "message": "Worker unknown"
+  },
+  "ui_obs02_detail_33": {
+    "message": "Worker not started"
+  },
+  "ui_obs02_detail_34": {
+    "message": "Worker starting"
+  },
+  "ui_obs02_detail_35": {
+    "message": "Current worker observed"
+  },
+  "ui_obs02_detail_36": {
+    "message": "Delivery not started"
+  },
+  "ui_obs02_detail_37": {
+    "message": "Application reports processing"
+  },
+  "ui_obs02_detail_38": {
+    "message": "Application reports delivery completed"
+  },
+  "ui_obs02_detail_39": {
+    "message": "Application reports delivery failed"
+  },
+  "ui_obs02_detail_40": {
+    "message": "Application reports partial delivery failure"
+  },
+  "ui_obs02_detail_41": {
+    "message": "Application reports delivery cancelled"
+  },
+  "ui_obs02_detail_42": {
+    "message": "Delivery outcome uncertain"
+  },
+  "ui_native_profile_disabled": {
+    "message": "Native functionality is unavailable in this build. Existing data is preserved."
+  },
+  "ui_unverified_media_attribution": {
+    "message": "Media with unverified page attribution"
+  },
+  "ui_unverified_timing_notice": {
+    "message": "May include media from a previous page. Review and select individually. Excluded from Select All."
+  },
+  "ui_invalid_job_destination": {
+    "message": "Invalid job destination. Select the save folder and submit again."
+  },
+  "ui_job_registration_unconfirmed": {
+    "message": "Job registration could not be confirmed. Check the job list before retrying."
+  },
+  "ui_filtered_selection_count": {
+    "message": "$arg1$ selected total · $arg2$ visible · $arg3$ hidden selections are also saved.",
+    "placeholders": {
+      "arg1": {"content": "$1"},
+      "arg2": {"content": "$2"},
+      "arg3": {"content": "$3"}
+    }
+  },
+  "ui_save_selection_changed_retry": {
+    "message": "The selection or save location changed. Please save again."
+  },
+  "ui_no_title_matches_selection_retained": {
+    "message": "No matching results. Previous selections are retained."
+  },
+  "ui_open_save_folder": {
+    "message": "Open save folder"
+  },
+  "ui_open_browser_downloads_folder": {
+    "message": "Open browser Downloads folder"
+  },
+  "ui_open_save_folder_requested": {
+    "message": "Save folder open requested."
+  },
+  "ui_open_browser_downloads_requested": {
+    "message": "Browser default Downloads folder open requested."
+  },
+  "ui_open_direct_folder_unsupported": {
+    "message": "Browser security restrictions prevent opening a directly selected folder in File Explorer."
+  },
+  "ui_open_folder_unavailable": {
+    "message": "Opening a folder is unavailable with this browser or Native connection."
+  },
+  "ui_open_folder_failed": {
+    "message": "Could not request opening the save folder."
+  },
+  "ui_open_folder_unconfirmed": {
+    "message": "Could not confirm the folder-open request. Check File Explorer."
+  },
+  "ui_metadata_persistence_failed": {
+    "message": "Metadata recording failed. Check the saved files."
+  },
+  "extensionName": {
+    "message": "VidPickX"
+  },
+  "actionTitle": {
+    "message": "Open VidPickX"
+  },
+  "ui_change_filename": {
+    "message": "Change filename"
+  },
+  "ui_preparing_file": {
+    "message": "Preparing file"
+  },
+  "ui_remove_from_list": {
+    "message": "Remove from list"
+  },
+  "ui_waiting": {
+    "message": "Waiting"
+  },
+  "ui_starting": {
+    "message": "Starting"
+  },
+  "ui_downloads_continue_when_you_close_the_popup": {
+    "message": "Downloads continue when you close the popup."
+  },
+  "ui_pause": {
+    "message": "Pause"
+  },
+  "ui_resume": {
+    "message": "Resume"
+  },
+  "ui_cancel": {
+    "message": "Cancel"
+  },
+  "ui_downloads": {
+    "message": "Downloads"
+  },
+  "ui_finished": {
+    "message": "Finished"
+  },
+  "ui_cancelled": {
+    "message": "Cancelled"
+  },
+  "ui_paused": {
+    "message": "Paused"
+  },
+  "ui_download_started": {
+    "message": "Download started."
+  },
+  "ui_launch_mode_accessibility": {
+    "message": "Icon launch mode: separate tab or popup"
+  },
+  "ui_open_from_toolbar": {
+    "message": "Open from toolbar"
+  },
+  "ui_tab": {
+    "message": "Tab"
+  },
+  "ui_popup": {
+    "message": "Popup"
+  },
+  "ui_keep_the_popup_open_until_saving_finishes": {
+    "message": "Keep the popup open until saving finishes."
+  },
+  "ui_downloading_and_merging_video": {
+    "message": "Downloading and merging video…"
+  },
+  "ui_search_video_titles": {
+    "message": "Search video titles"
+  },
+  "ui_processing_video": {
+    "message": "Processing video…"
+  },
+  "ui_retry_quality_lookup": {
+    "message": "Retry quality lookup"
+  },
+  "ui_click_the_vidpickx_icon_on_the_source_website_tab": {
+    "message": "Click the VidPickX icon on the source website tab."
+  },
+  "ui_allow_other_youtube_tabs": {
+    "message": "Allow other YouTube tabs"
+  },
+  "ui_resolution_unavailable": {
+    "message": "Resolution unavailable"
+  },
+  "ui_checking_quality": {
+    "message": "Checking quality"
+  },
+  "ui_could_not_check_quality": {
+    "message": "Could not check quality"
+  },
+  "ui_save_file": {
+    "message": "Save file"
+  },
+  "ui_analyze_again": {
+    "message": "Analyze again"
+  },
+  "ui_reload_source_tab": {
+    "message": "Reload source tab"
+  },
+  "ui_this_video_requires_separate_stream_merging_or_signature_processi": {
+    "message": "This video requires separate-stream merging or signature processing, which is not supported yet."
+  },
+  "ui_youtube_separate_video_audio_streams_and_signature_processing_are": {
+    "message": "YouTube: separate video/audio streams and signature processing are not supported yet."
+  },
+  "ui_photo": {
+    "message": "· Photo"
+  },
+  "ui_save_current_page": {
+    "message": "Save media"
+  },
+  "ui_analyze_current_page": {
+    "message": "Analyze current page"
+  },
+  "ui_load_qualities": {
+    "message": "Load qualities"
+  },
+  "ui_original": {
+    "message": "Original"
+  },
+  "ui_vidpickx": {
+    "message": "VidPickX"
+  },
+  "ui_save_location": {
+    "message": "Save location"
+  },
+  "ui_choose_change_folder": {
+    "message": "Choose / change folder"
+  },
+  "ui_use_browser_downloads_folder": {
+    "message": "Use browser Downloads folder"
+  },
+  "ui_job_interrupted_select_the_files_again_to_save": {
+    "message": "Job interrupted. Select the files again to save."
+  },
+  "ui_image_signature_does_not_match_the_response_type": {
+    "message": "Image signature does not match the response type."
+  },
+  "ui_first_choose_a_save_folder_the_windows_videos_folder_is_suggested": {
+    "message": "First, choose a save folder. The Windows Videos folder is suggested."
+  },
+  "ui_choose_and_allow_a_folder_once_you_can_change_it_later": {
+    "message": "Choose and allow a folder once. You can change it later."
+  },
+  "ui_video_quality": {
+    "message": "Video quality"
+  },
+  "ui_advanced_quality_selection": {
+    "message": "Advanced quality selection"
+  },
+  "ui_advanced_quality_selected": {
+    "message": "Advanced quality selected"
+  },
+  "ui_quality_by_codec_and_fps": {
+    "message": "Quality by codec and FPS"
+  },
+  "ui_all_provided_formats": {
+    "message": "All provided formats"
+  },
+  "ui_highest_available_quality": {
+    "message": "Highest available quality"
+  },
+  "ui_prefer_480p_otherwise_highest": {
+    "message": "Prefer 480p (otherwise highest)"
+  },
+  "ui_videos_from_other_sites": {
+    "message": "Videos from other sites"
+  },
+  "ui_select_a_tab_and_find_videos_if_hls_is_missing_briefly_play_the_v": {
+    "message": "Select a tab and find videos. If HLS is missing, briefly play the video and search again."
+  },
+  "ui_videos_and_photos_from_other_sites": {
+    "message": "Videos and photos from other sites"
+  },
+  "ui_find_videos_and_photos": {
+    "message": "Find videos and photos"
+  },
+  "ui_allow_media_servers": {
+    "message": "Allow media servers"
+  },
+  "ui_save_selected_file": {
+    "message": "Save selected file"
+  },
+  "ui_no_videos_or_photos_found_briefly_play_the_video_and_try_again": {
+    "message": "No videos or photos found. Briefly play the video and try again."
+  },
+  "ui_refresh_tabs": {
+    "message": "Refresh tabs"
+  },
+  "ui_find_videos": {
+    "message": "Find videos"
+  },
+  "ui_allow_video_servers": {
+    "message": "Allow video servers"
+  },
+  "ui_save_web_video": {
+    "message": "Save web video"
+  },
+  "ui_open_posts": {
+    "message": "Open posts"
+  },
+  "ui_loading_open_post_tabs": {
+    "message": "Loading open post tabs."
+  },
+  "ui_refresh_list": {
+    "message": "Refresh list"
+  },
+  "ui_select_all": {
+    "message": "Select all"
+  },
+  "ui_check_or_edit_the_class_date_duplicate_posts_appear_once": {
+    "message": "Check or edit the class date. Duplicate posts appear once."
+  },
+  "ui_playback_is_not_required_for_band_videos_keep_this_screen_and_sou": {
+    "message": "Playback is not required for BAND videos. Keep this screen and source tabs open while saving."
+  },
+  "ui_save_retry_band_posts": {
+    "message": "Save / retry BAND posts"
+  },
+  "ui_stop": {
+    "message": "Stop"
+  },
+  "ui_save_progress": {
+    "message": "Save progress"
+  },
+  "ui_preparing": {
+    "message": "Preparing"
+  },
+  "ui_band_text_is_saved_as_txt_web_videos_are_saved_as_mp4_webm_or_hls": {
+    "message": "BAND text is saved as TXT. Web videos are saved as MP4, WebM, or HLS MPEG-TS."
+  },
+  "ui_sign_in_to_band_and_open_the_posts_you_want_to_save": {
+    "message": "Sign in to BAND and open the posts you want to save."
+  },
+  "ui_checking_posts": {
+    "message": "Checking posts"
+  },
+  "ui_list_ready": {
+    "message": "List ready"
+  },
+  "ui_could_not_load_the_list": {
+    "message": "Could not load the list"
+  },
+  "ui_save_folder_selected": {
+    "message": "Save folder selected"
+  },
+  "ui_stopping": {
+    "message": "Stopping…"
+  },
+  "ui_select_posts_to_save": {
+    "message": "Select posts to save."
+  },
+  "ui_choose_a_save_folder_first": {
+    "message": "Choose a save folder first."
+  },
+  "ui_check_the_save_dates": {
+    "message": "Check the save dates."
+  },
+  "ui_write_permission_for_the_selected_folder_is_required": {
+    "message": "Write permission for the selected folder is required."
+  },
+  "ui_saving_was_stopped": {
+    "message": "Saving was stopped."
+  },
+  "ui_open_a_tab_containing_a_video": {
+    "message": "Open a tab containing a video."
+  },
+  "ui_checking_site_access_allow_it_if_your_browser_asks": {
+    "message": "Checking site access. Allow it if your browser asks."
+  },
+  "ui_allow_site_access_to_find_videos_in_the_tab": {
+    "message": "Allow site access to find videos in the tab."
+  },
+  "ui_the_tab_url_changed_refresh_the_tab_list": {
+    "message": "The tab URL changed. Refresh the tab list."
+  },
+  "ui_drm_videos_are_not_supported": {
+    "message": "DRM videos are not supported."
+  },
+  "ui_no_video_url_was_found_briefly_play_it_in_the_source_tab_and_try": {
+    "message": "No video URL was found. Briefly play it in the source tab and try again."
+  },
+  "ui_video_server_access_was_not_allowed": {
+    "message": "Video server access was not allowed."
+  },
+  "ui_video_server_access_allowed": {
+    "message": "Video server access allowed."
+  },
+  "ui_allow_video_server_access_to_save": {
+    "message": "Allow video server access to save."
+  },
+  "ui_connecting_to_the_video": {
+    "message": "Connecting to the video…"
+  },
+  "ui_allow_write_access_to_the_save_folder": {
+    "message": "Allow write access to the save folder."
+  },
+  "ui_browser_downloads_video_downloader_change_the_location_in_browser": {
+    "message": "Browser Downloads / Video Downloader — change the location in browser download settings."
+  },
+  "ui_saving_under_the_browser_downloads_folder": {
+    "message": "Saving under the browser Downloads folder."
+  },
+  "ui_browser_download_permission_is_required": {
+    "message": "Browser download permission is required."
+  },
+  "ui_an_update_is_required_reload_vidpickx_on_the_brave_extensions_pag": {
+    "message": "An update is required. Reload VidPickX on the Brave extensions page and try again."
+  },
+  "ui_the_browser_download_was_interrupted": {
+    "message": "The browser download was interrupted."
+  },
+  "ui_allow_photo_servers": {
+    "message": "Allow photo servers"
+  },
+  "ui_posts_with_photos_require_photo_server_access_keep_this_screen_an": {
+    "message": "Posts with photos require photo server access. Keep this screen and source tabs open while saving."
+  },
+  "ui_photo_server_access_allowed": {
+    "message": "Photo server access allowed."
+  },
+  "ui_photo_server_access_is_required": {
+    "message": "Photo server access is required."
+  },
+  "ui_select_allow_photo_servers_first": {
+    "message": "Select Allow photo servers first."
+  },
+  "ui_access_to_video_segment_and_key_servers_is_required_select_save_w": {
+    "message": "Access to video segment and key servers is required. Select Save web video again to allow them."
+  },
+  "ui_the_video_list_changed_refresh_the_list": {
+    "message": "The video list changed. Refresh the list."
+  },
+  "ui_no_supported_band_mp4_url_was_found": {
+    "message": "No supported BAND MP4 URL was found."
+  },
+  "ui_unsupported_hls_encryption_or_drm": {
+    "message": "Unsupported HLS encryption or DRM."
+  },
+  "ui_this_hls_segment_format_is_not_supported": {
+    "message": "This HLS segment format is not supported."
+  },
+  "ui_only_completed_hls_videos_are_supported_separate_audio_tracks_are": {
+    "message": "Only completed HLS videos are supported. Separate audio tracks are not supported."
+  },
+  "ui_the_video_format_or_file_size_is_invalid": {
+    "message": "The video format or file size is invalid."
+  },
+  "ui_video_server_response_http": {
+    "message": "Video server response HTTP"
+  },
+  "ui_video_url_request_timed_out_try_again": {
+    "message": "Video URL request timed out. Try again."
+  },
+  "ui_before_saving": {
+    "message": "Before saving"
+  },
+  "ui_no_posts_selected": {
+    "message": "No posts selected"
+  },
+  "ui_keep_the_source_tab_open_while_saving": {
+    "message": "Keep the source tab open while saving."
+  },
+  "ui_website_tab": {
+    "message": "Website tab"
+  },
+  "ui_detected_videos": {
+    "message": "Detected videos"
+  },
+  "ui_save_filename": {
+    "message": "Save filename"
+  },
+  "ui_could_not_confirm_the_post_save_result": {
+    "message": "Could not confirm the post save result."
+  },
+  "progress_quality_error_prefix": {
+    "message": "Could not check quality: "
+  },
+  "progress_saving_file_prefix": {
+    "message": "Saving file · "
+  },
+  "progress_media_count": {
+    "message": "$arg1$ videos · $arg2$ photos found.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "progress_best_quality": {
+    "message": "Best quality ($arg1$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_youtube_limited": {
+    "message": "YouTube: separate video/audio streams and signature processing are not supported yet."
+  },
+  "progress_post_video_count": {
+    "message": "$arg1$ posts · $arg2$ videos",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "progress_selection_count": {
+    "message": "$arg1$ posts · $arg2$ videos · $arg3$ photos selected",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "progress_video_url_count": {
+    "message": "$arg1$ video URLs found.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_allow_server_suffix": {
+    "message": " Allow video servers before saving."
+  },
+  "progress_remembered_folder": {
+    "message": "Save folder: $arg1$ (remembered)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_chosen_folder": {
+    "message": "Save folder: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_hls_progress": {
+    "message": "Saving HLS segments $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_mb_progress": {
+    "message": "Saving $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_saved_file": {
+    "message": "Saved: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_http_error": {
+    "message": "Video server returned HTTP $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_allow_additional_server": {
+    "message": "Allow video server $arg1$ and try saving again.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_post_metadata": {
+    "message": "Posted: $arg1$ · $arg2$ videos · $arg3$ photos · $arg4$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      },
+      "arg4": {
+        "content": "$4"
+      }
+    }
+  },
+  "progress_saving_photo": {
+    "message": "Saving photo: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_checking_url": {
+    "message": "Checking video URL: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_saving_name": {
+    "message": "Saving: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_band_done": {
+    "message": "Done · saved $arg1$ · existing $arg2$ · failed $arg3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "progress_band_partial_failed": {
+    "message": "Partially failed · saved $arg1$ · existing $arg2$ · failed $arg3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "progress_band_failed": {
+    "message": "Failed · saved $arg1$ · existing $arg2$ · failed $arg3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "progress_band_stopped": {
+    "message": "Stopped · saved $arg1$ · existing $arg2$ · failed $arg3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "extensionDescription": {
+    "message": "Save BAND posts and supported web videos (MP4, WebM, HLS) to a selected folder."
+  },
+  "languageAuto": {
+    "message": "Auto"
+  },
+  "ui_background_connection": {
+    "message": "Could not connect to the background job."
+  },
+  "ui_saved": {
+    "message": "Saved"
+  },
+  "ui_band_no_response": {
+    "message": "The BAND tab did not respond."
+  },
+  "ui_saving": {
+    "message": "Saving"
+  },
+  "ui_site_permission": {
+    "message": "Allow access to this site in the browser extension settings."
+  },
+  "ui_quality_unavailable": {
+    "message": "The selected quality is no longer available. Reload the quality list."
+  },
+  "ui_failed": {
+    "message": "Failed"
+  },
+  "ui_stopped": {
+    "message": "Stopped"
+  },
+  "ui_done": {
+    "message": "Done"
+  },
+  "ui_partial_failed": {
+    "message": "Partially failed"
+  },
+  "ui_source_tab_missing": {
+    "message": "Could not find the source tab."
+  },
+  "ui_source_tab_reloaded": {
+    "message": "Source tab reloaded. Analyze again after it finishes loading."
+  },
+  "ui_quality_unknown": {
+    "message": "Could not determine the quality."
+  },
+  "ui_start_failed": {
+    "message": "Could not start the download job."
+  },
+  "ui_download": {
+    "message": "Download"
+  },
+  "ui_background_continue": {
+    "message": "Downloads continue after closing the popup."
+  },
+  "ui_invalid_download_url": {
+    "message": "Invalid download URL."
+  },
+  "ui_unsupported_action": {
+    "message": "Unsupported operation."
+  },
+  "ui_unsupported_video_url": {
+    "message": "Unsupported video URL."
+  },
+  "ui_not_hls": {
+    "message": "Not an HLS playlist."
+  },
+  "ui_unsupported_init": {
+    "message": "Unsupported initialization segment URL or byte range."
+  },
+  "ui_init_requires_iv": {
+    "message": "An encrypted initialization segment requires an IV."
+  },
+  "ui_invalid_hls_encryption_attributes": {
+    "message": "Invalid HLS encryption attributes."
+  },
+  "ui_invalid_iv": {
+    "message": "Invalid HLS initialization vector."
+  },
+  "ui_playlist_depth": {
+    "message": "HLS playlist nesting is too deep."
+  },
+  "ui_invalid_sequence": {
+    "message": "Invalid HLS sequence value."
+  },
+  "ui_invalid_aes_key": {
+    "message": "Invalid HLS AES-128 key length."
+  },
+  "ui_mixed_hls": {
+    "message": "HLS contains a mixture of TS and MP4."
+  },
+  "ui_init_changed": {
+    "message": "MP4 with changing initialization information is not supported."
+  },
+  "ui_invalid_mp4_init": {
+    "message": "Invalid MP4 initialization segment."
+  },
+  "ui_incomplete_video": {
+    "message": "Did not receive a complete video file response."
+  },
+  "ui_band_url_rejected": {
+    "message": "This is not an allowed BAND MP4 URL."
+  },
+  "ui_idle_timeout": {
+    "message": "Stopped after 60 seconds without receiving data. Try again."
+  },
+  "ui_empty_video": {
+    "message": "Empty video response."
+  },
+  "ui_not_mp4": {
+    "message": "Response is not MP4."
+  },
+  "ui_save_stopped": {
+    "message": "Saving stopped"
+  },
+  "ui_invalid_mp4": {
+    "message": "Invalid MP4 file."
+  },
+  "ui_size_mismatch": {
+    "message": "Download size does not match. Try again."
+  },
+  "ui_temporary_storage": {
+    "message": "This browser does not support the temporary storage required for fallback saving."
+  },
+  "ui_unsupported_image": {
+    "message": "Unsupported image format."
+  },
+  "ui_image_download_size_limit": {
+    "message": "Image download exceeds the size limit."
+  },
+  "ui_image_incomplete_response": {
+    "message": "A complete image response was not received."
+  },
+  "ui_direct_stage_failed": {
+    "message": "Temporary video storage failed. Check available browser storage."
+  },
+  "ui_direct_stage_unsupported": {
+    "message": "This browser does not support temporary video storage."
+  },
+  "ui_empty_image": {
+    "message": "Image is empty."
+  },
+  "ui_open_band_post": {
+    "message": "Open the BAND post detail page."
+  },
+  "ui_post_changed": {
+    "message": "The post in the tab changed. Reload the list."
+  },
+  "ui_body_missing": {
+    "message": "Could not find the post body. Check sign-in and loading."
+  },
+  "ui_invalid_video_index": {
+    "message": "Invalid video number."
+  },
+  "ui_video_expired": {
+    "message": "This video is restricted or expired."
+  },
+  "ui_band_structure_changed": {
+    "message": "The BAND video structure changed. An extension update is required."
+  },
+  "ui_video_url_function": {
+    "message": "Could not find the video URL request function."
+  },
+  "ui_no_downloadable_video": {
+    "message": "No downloadable video found."
+  },
+  "ui_band_info_failed": {
+    "message": "Could not retrieve video information from BAND."
+  },
+  "ui_post_date_missing": {
+    "message": "Could not read the post date. Specify a date."
+  },
+  "ui_class_date_missing": {
+    "message": "No class date: using the post date."
+  },
+  "ui_body_date_invalid": {
+    "message": "Invalid date in the post: using the post date."
+  },
+  "ui_weekday_mismatch": {
+    "message": "The weekday and date in the post do not match: check the date."
+  },
+  "ui_save_date_check": {
+    "message": "Check the save date."
+  },
+  "progress_band_read_fail_count": {
+    "message": "$arg1$ posts · $arg2$ videos · $arg3$ read failures",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "progress_photo_number": {
+    "message": "Photo $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_quality_label": {
+    "message": "Best quality ($arg1$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_site_host_permission": {
+    "message": "Allow access to $arg1$ in the browser extension settings.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_youtube_tab_skipped": {
+    "message": "Could not analyze $arg1$ YouTube tabs. Allow site access for those tabs.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_full_host_access": {
+    "message": "Allow access to all HTTP/HTTPS sites"
+  },
+  "ui_host_access_hint": {
+    "message": "Site-by-site access is the default. Full access is optional; media security checks remain active."
+  },
+  "ui_pending_hosts": {
+    "message": "Additional media site permissions are required."
+  },
+  "ui_allow_listed_hosts": {
+    "message": "Allow listed sites"
+  },
+  "ui_full_host_mode": {
+    "message": "All-sites access mode"
+  },
+  "ui_partial_host_mode": {
+    "message": "Some broad site permissions remain."
+  },
+  "ui_selective_host_mode": {
+    "message": "Site-by-site access mode"
+  },
+  "ui_retry_after_grant": {
+    "message": "Allow the listed sites, then retry."
+  },
+  "ui_site_denied": {
+    "message": "Site access was denied."
+  },
+  "ui_grant_source": {
+    "message": "Click Analyze again to allow the source site."
+  },
+  "ui_site_granted": {
+    "message": "Site permissions checked. Run Save or Analyze again."
+  },
+  "ui_private_error": {
+    "message": "An error occurred. Please retry."
+  },
+  "ui_post_saved": {
+    "message": "Post text saved"
+  },
+  "ui_image_saved": {
+    "message": "Image saved"
+  },
+  "ui_video_saved": {
+    "message": "Video saved"
+  },
+  "ui_media_job_processed": {
+    "message": "Media save operation processed"
+  },
+  "ui_hls_response_size_limit": {
+    "message": "The HLS response exceeds the supported size limit."
+  },
+  "ui_delivery_uncertain": {
+    "message": "Final file delivery could not be confirmed. Check the destination before trying again."
+  },
+  "ui_reselect_quality": {
+    "message": "Select a quality again."
+  },
+  "ui_save_not_confirmed": {
+    "message": "File save completion was not confirmed."
+  },
+  "ui_confirming_final_save": {
+    "message": "Confirming final file save…"
+  },
+  "ui_processing_stream": {
+    "message": "Processing media stream…"
+  },
+  "ui_current_phase": {
+    "message": "Current phase"
+  },
+  "ui_native_missing_help": {
+    "message": "Native connection not found. Check registration in the Native setup menu."
+  },
+  "ui_native_forbidden_help": {
+    "message": "Native connection denied. Check the extension ID and Native registration."
+  },
+  "ui_native_disconnected_help": {
+    "message": "Native connection closed. Check Native setup and the runtime environment."
+  },
+  "ui_native_node_help": {
+    "message": "Node.js 22 or later is required. Check the runtime in the Native setup menu."
+  },
+  "ui_native_ytdlp_help": {
+    "message": "The reviewed yt-dlp version is required. Check dependencies in the Native setup menu."
+  },
+  "ui_native_ffmpeg_help": {
+    "message": "FFmpeg integrity verification failed. Check the reviewed setup package."
+  },
+  "ui_native_dependency_help": {
+    "message": "Native dependencies are unavailable. Check the runtime in the Native setup menu."
+  },
+  "ui_saving_photo_phase": {
+    "message": "Saving image"
+  },
+  "progress_receiving_bytes_prefix": {
+    "message": "Receiving media data · "
+  },
+  "progress_transferring_file_prefix": {
+    "message": "Transferring file · "
+  },
+  "progress_current_phase_percent": {
+    "message": "Current phase $value$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_native_processing_timeout": {
+    "message": "Native file delivery timed out before confirmation."
+  },
+  "ui_native_invalid_size": {
+    "message": "Invalid Native video file size."
+  },
+  "ui_native_incomplete_file": {
+    "message": "Native video file is incomplete."
+  },
+  "ui_native_file_operation_failed": {
+    "message": "Native file operation failed."
+  },
+  "ui_native_operation_failed": {
+    "message": "Native operation failed."
+  },
+  "progress_confirmed_results": {
+    "message": "Confirmed results · saved $completed$ · existing $skipped$ · failed $failed$",
+    "placeholders": {
+      "completed": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      },
+      "failed": {
+        "content": "$3"
+      }
+    }
+  },
+  "ui_save_location_short": {
+    "message": "Save location"
+  },
+  "ui_select_save_folder_short": {
+    "message": "Select a save folder."
+  },
+  "ui_browser_download_folder_short": {
+    "message": "Browser downloads folder"
+  },
+  "ui_selected_folder_short": {
+    "message": "Save folder: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_launch_short": {
+    "message": "Launch"
+  },
+  "ui_tab_short": {
+    "message": "Tab"
+  },
+  "ui_all_sites_access_label": {
+    "message": "Allow access to all sites"
+  },
+  "ui_host_access_tooltip": {
+    "message": "Site-specific permissions are the default. Full HTTP/HTTPS access is optional; media security checks remain active."
+  },
+  "ui_media_unverified_badge": {
+    "message": "Unverified"
+  },
+  "ui_media_server_address": {
+    "message": "Server address"
+  },
+  "ui_language_selector_label": {
+    "message": "Language"
+  }
+}

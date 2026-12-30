@@ -1,0 +1,13 @@
+{
+  "default": "en",
+  "languages": [
+    {
+      "id": "en",
+      "label": "English"
+    },
+    {
+      "id": "ko",
+      "label": "한국어"
+    }
+  ]
+}

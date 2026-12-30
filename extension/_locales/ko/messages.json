@@ -1,0 +1,1179 @@
+{
+  "ui_obs02_detail_01": {
+    "message": "작업 상세"
+  },
+  "ui_obs02_detail_02": {
+    "message": "상세 정보 확인 불가"
+  },
+  "ui_obs02_detail_03": {
+    "message": "작업 상세 새로고침"
+  },
+  "ui_obs02_detail_04": {
+    "message": "작업 상세 불러오는 중…"
+  },
+  "ui_obs02_detail_05": {
+    "message": "마지막 조회 정보입니다. 다시 확인하려면 새로고침하세요."
+  },
+  "ui_obs02_detail_06": {
+    "message": "작업 상태가 변경되었습니다. 상세 정보를 새로고침하세요."
+  },
+  "ui_obs02_detail_07": {
+    "message": "작업 상세는 조회 전용입니다."
+  },
+  "ui_obs02_detail_08": {
+    "message": "작업 ID"
+  },
+  "ui_obs02_detail_09": {
+    "message": "작업 상태"
+  },
+  "ui_obs02_detail_10": {
+    "message": "저장 위치 연결"
+  },
+  "ui_obs02_detail_11": {
+    "message": "검증된 작업 연결 참조"
+  },
+  "ui_obs02_detail_12": {
+    "message": "Worker 상태"
+  },
+  "ui_obs02_detail_13": {
+    "message": "Worker 세대"
+  },
+  "ui_obs02_detail_14": {
+    "message": "애플리케이션 저장 처리 상태"
+  },
+  "ui_obs02_detail_15": {
+    "message": "실제 파일 저장 확인"
+  },
+  "ui_obs02_detail_16": {
+    "message": "실제 파일 저장 미확인"
+  },
+  "ui_obs02_detail_17": {
+    "message": "고급 작업 상세"
+  },
+  "ui_obs02_detail_18": {
+    "message": "런타임 식별자"
+  },
+  "ui_obs02_detail_19": {
+    "message": "저장 위치 연결 참조"
+  },
+  "ui_obs02_detail_20": {
+    "message": "작업 대기 중"
+  },
+  "ui_obs02_detail_21": {
+    "message": "작업 시작 중"
+  },
+  "ui_obs02_detail_22": {
+    "message": "작업 실행 중"
+  },
+  "ui_obs02_detail_23": {
+    "message": "작업 일시 정지"
+  },
+  "ui_obs02_detail_24": {
+    "message": "작업 취소 처리 중"
+  },
+  "ui_obs02_detail_25": {
+    "message": "애플리케이션 보고: 작업 완료"
+  },
+  "ui_obs02_detail_26": {
+    "message": "애플리케이션 보고: 작업 실패"
+  },
+  "ui_obs02_detail_27": {
+    "message": "애플리케이션 보고: 작업 일부 실패"
+  },
+  "ui_obs02_detail_28": {
+    "message": "애플리케이션 보고: 작업 취소"
+  },
+  "ui_obs02_detail_29": {
+    "message": "작업 결과 불확실"
+  },
+  "ui_obs02_detail_30": {
+    "message": "이 프로필에서 작업 이용 불가"
+  },
+  "ui_obs02_detail_31": {
+    "message": "작업 상태 미확인"
+  },
+  "ui_obs02_detail_32": {
+    "message": "Worker 미확인"
+  },
+  "ui_obs02_detail_33": {
+    "message": "Worker 시작 전"
+  },
+  "ui_obs02_detail_34": {
+    "message": "Worker 시작 중"
+  },
+  "ui_obs02_detail_35": {
+    "message": "현재 Worker 조회 확인"
+  },
+  "ui_obs02_detail_36": {
+    "message": "저장 처리 시작 전"
+  },
+  "ui_obs02_detail_37": {
+    "message": "애플리케이션 보고: 처리 중"
+  },
+  "ui_obs02_detail_38": {
+    "message": "애플리케이션 보고: 저장 처리 완료"
+  },
+  "ui_obs02_detail_39": {
+    "message": "애플리케이션 보고: 저장 처리 실패"
+  },
+  "ui_obs02_detail_40": {
+    "message": "애플리케이션 보고: 저장 처리 일부 실패"
+  },
+  "ui_obs02_detail_41": {
+    "message": "애플리케이션 보고: 저장 처리 취소"
+  },
+  "ui_obs02_detail_42": {
+    "message": "저장 처리 결과 불확실"
+  },
+  "ui_native_profile_disabled": {
+    "message": "이 빌드에서 Native 기능은 사용할 수 없습니다. 기존 데이터는 보존됩니다."
+  },
+  "ui_unverified_media_attribution": {
+    "message": "페이지 귀속 미확인 미디어"
+  },
+  "ui_unverified_timing_notice": {
+    "message": "이전 페이지의 미디어가 포함될 수 있습니다. 개별 확인 후 선택하세요. 전체 선택에서 제외됩니다."
+  },
+  "ui_invalid_job_destination": {
+    "message": "작업의 저장 위치가 유효하지 않습니다. 저장 폴더를 다시 선택하고 저장하세요."
+  },
+  "ui_job_registration_unconfirmed": {
+    "message": "작업 등록 여부를 확인하지 못했습니다. 다시 시도하기 전 작업 목록을 확인하세요."
+  },
+  "ui_filtered_selection_count": {
+    "message": "전체 선택 $arg1$개 · 화면 표시 $arg2$개 · 숨겨진 선택 $arg3$개도 저장됩니다.",
+    "placeholders": {
+      "arg1": {"content": "$1"},
+      "arg2": {"content": "$2"},
+      "arg3": {"content": "$3"}
+    }
+  },
+  "ui_save_selection_changed_retry": {
+    "message": "선택한 항목 또는 저장 위치가 변경되었습니다. 다시 저장하세요."
+  },
+  "ui_no_title_matches_selection_retained": {
+    "message": "검색 결과가 없습니다. 이전 선택은 유지됩니다."
+  },
+  "ui_open_save_folder": {
+    "message": "저장 폴더 열기"
+  },
+  "ui_open_browser_downloads_folder": {
+    "message": "브라우저 다운로드 폴더 열기"
+  },
+  "ui_open_save_folder_requested": {
+    "message": "저장 폴더 열기를 요청했습니다."
+  },
+  "ui_open_browser_downloads_requested": {
+    "message": "브라우저 기본 다운로드 폴더 열기를 요청했습니다."
+  },
+  "ui_open_direct_folder_unsupported": {
+    "message": "직접 선택한 폴더는 브라우저 보안 제한으로 탐색기에서 열 수 없습니다."
+  },
+  "ui_open_folder_unavailable": {
+    "message": "이 브라우저 또는 Native 연결에서 폴더 열기를 지원하지 않습니다."
+  },
+  "ui_open_folder_failed": {
+    "message": "저장 폴더 열기를 요청하지 못했습니다."
+  },
+  "ui_open_folder_unconfirmed": {
+    "message": "저장 폴더 열기 요청을 확인하지 못했습니다. 탐색기를 확인해 주세요."
+  },
+  "ui_metadata_persistence_failed": {
+    "message": "메타데이터 기록에 실패했습니다. 저장된 파일을 확인하세요."
+  },
+  "extensionName": {
+    "message": "VidPickX"
+  },
+  "actionTitle": {
+    "message": "VidPickX 열기"
+  },
+  "ui_change_filename": {
+    "message": "파일명 변경"
+  },
+  "ui_preparing_file": {
+    "message": "파일 준비 중"
+  },
+  "ui_remove_from_list": {
+    "message": "목록에서 지우기"
+  },
+  "ui_waiting": {
+    "message": "대기 중"
+  },
+  "ui_starting": {
+    "message": "시작 중"
+  },
+  "ui_downloads_continue_when_you_close_the_popup": {
+    "message": "팝업을 닫아도 다운로드는 계속됩니다."
+  },
+  "ui_pause": {
+    "message": "일시 정지"
+  },
+  "ui_resume": {
+    "message": "재개"
+  },
+  "ui_cancel": {
+    "message": "취소"
+  },
+  "ui_downloads": {
+    "message": "다운로드 작업"
+  },
+  "ui_finished": {
+    "message": "작업 종료"
+  },
+  "ui_cancelled": {
+    "message": "취소됨"
+  },
+  "ui_paused": {
+    "message": "일시 정지됨"
+  },
+  "ui_download_started": {
+    "message": "다운로드 작업을 시작했습니다."
+  },
+  "ui_launch_mode_accessibility": {
+    "message": "아이콘 실행 방식: 별도 탭 또는 팝업"
+  },
+  "ui_open_from_toolbar": {
+    "message": "아이콘 실행 방식"
+  },
+  "ui_tab": {
+    "message": "별도 탭"
+  },
+  "ui_popup": {
+    "message": "팝업"
+  },
+  "ui_keep_the_popup_open_until_saving_finishes": {
+    "message": "저장이 끝날 때까지 팝업을 열어 두세요."
+  },
+  "ui_downloading_and_merging_video": {
+    "message": "영상 다운로드 및 병합 중…"
+  },
+  "ui_search_video_titles": {
+    "message": "영상 제목 검색"
+  },
+  "ui_processing_video": {
+    "message": "영상 처리 중…"
+  },
+  "ui_retry_quality_lookup": {
+    "message": "화질 다시 읽기"
+  },
+  "ui_click_the_vidpickx_icon_on_the_source_website_tab": {
+    "message": "원본 웹사이트 탭에서 VidPickX 아이콘을 눌러 주세요."
+  },
+  "ui_allow_other_youtube_tabs": {
+    "message": "다른 YouTube 탭 허용"
+  },
+  "ui_resolution_unavailable": {
+    "message": "해상도 확인 불가"
+  },
+  "ui_checking_quality": {
+    "message": "화질 확인 중"
+  },
+  "ui_could_not_check_quality": {
+    "message": "화질 확인 실패"
+  },
+  "ui_save_file": {
+    "message": "파일 저장"
+  },
+  "ui_analyze_again": {
+    "message": "다시 분석"
+  },
+  "ui_reload_source_tab": {
+    "message": "원본 탭 새로고침"
+  },
+  "ui_this_video_requires_separate_stream_merging_or_signature_processi": {
+    "message": "이 영상은 분리 스트림 또는 서명 변환이 필요하여 아직 저장할 수 없습니다."
+  },
+  "ui_youtube_separate_video_audio_streams_and_signature_processing_are": {
+    "message": "YouTube: 분리된 영상·음성 및 서명 변환이 필요한 형식은 아직 지원하지 않습니다."
+  },
+  "ui_photo": {
+    "message": "· 사진"
+  },
+  "ui_save_current_page": {
+    "message": "미디어 저장"
+  },
+  "ui_analyze_current_page": {
+    "message": "현재 페이지 분석"
+  },
+  "ui_load_qualities": {
+    "message": "화질 목록 읽기"
+  },
+  "ui_original": {
+    "message": "원본"
+  },
+  "ui_vidpickx": {
+    "message": "VidPickX"
+  },
+  "ui_save_location": {
+    "message": "저장할 위치"
+  },
+  "ui_choose_change_folder": {
+    "message": "저장 폴더 선택 / 변경"
+  },
+  "ui_use_browser_downloads_folder": {
+    "message": "브라우저 다운로드 폴더 사용"
+  },
+  "ui_job_interrupted_select_the_files_again_to_save": {
+    "message": "작업이 중단되었습니다. 다시 선택하여 저장하세요."
+  },
+  "ui_image_signature_does_not_match_the_response_type": {
+    "message": "이미지 파일 형식이 응답과 일치하지 않습니다."
+  },
+  "ui_first_choose_a_save_folder_the_windows_videos_folder_is_suggested": {
+    "message": "최초 설정: Windows 동영상 폴더를 선택해 주세요."
+  },
+  "ui_choose_and_allow_a_folder_once_you_can_change_it_later": {
+    "message": "처음 한 번 폴더를 허용하면 기억합니다. 이후 변경할 수 있습니다."
+  },
+  "ui_video_quality": {
+    "message": "영상 화질"
+  },
+  "ui_advanced_quality_selection": {
+    "message": "고급 화질 선택"
+  },
+  "ui_advanced_quality_selected": {
+    "message": "고급 화질 선택됨"
+  },
+  "ui_quality_by_codec_and_fps": {
+    "message": "코덱 및 FPS별 화질"
+  },
+  "ui_all_provided_formats": {
+    "message": "제공 형식 전체"
+  },
+  "ui_highest_available_quality": {
+    "message": "제공되는 최고 화질"
+  },
+  "ui_prefer_480p_otherwise_highest": {
+    "message": "480p 우선 (없으면 최고 화질)"
+  },
+  "ui_videos_from_other_sites": {
+    "message": "다른 사이트 동영상"
+  },
+  "ui_select_a_tab_and_find_videos_if_hls_is_missing_briefly_play_the_v": {
+    "message": "탭을 선택해 검색하세요. HLS가 목록에 없으면 원본 탭에서 잠깐 재생한 뒤 다시 검색하세요."
+  },
+  "ui_videos_and_photos_from_other_sites": {
+    "message": "다른 사이트 영상과 사진"
+  },
+  "ui_find_videos_and_photos": {
+    "message": "영상과 사진 찾기"
+  },
+  "ui_allow_media_servers": {
+    "message": "미디어 서버 허용"
+  },
+  "ui_save_selected_file": {
+    "message": "선택한 파일 저장"
+  },
+  "ui_no_videos_or_photos_found_briefly_play_the_video_and_try_again": {
+    "message": "영상이나 사진을 찾지 못했습니다. 영상을 잠깐 재생한 뒤 다시 찾으세요."
+  },
+  "ui_refresh_tabs": {
+    "message": "탭 새로고침"
+  },
+  "ui_find_videos": {
+    "message": "영상 찾기"
+  },
+  "ui_allow_video_servers": {
+    "message": "영상 서버 허용"
+  },
+  "ui_save_web_video": {
+    "message": "웹 영상 저장"
+  },
+  "ui_open_posts": {
+    "message": "열린 게시글"
+  },
+  "ui_loading_open_post_tabs": {
+    "message": "현재 브라우저의 게시글 탭을 불러옵니다."
+  },
+  "ui_refresh_list": {
+    "message": "목록 새로고침"
+  },
+  "ui_select_all": {
+    "message": "전체 선택"
+  },
+  "ui_check_or_edit_the_class_date_duplicate_posts_appear_once": {
+    "message": "수업 날짜를 확인하고 필요하면 수정하세요. 같은 글은 한 번만 표시합니다."
+  },
+  "ui_playback_is_not_required_for_band_videos_keep_this_screen_and_sou": {
+    "message": "동영상 재생은 필요 없습니다. 저장 중에는 이 화면과 원본 탭을 열어 두세요."
+  },
+  "ui_save_retry_band_posts": {
+    "message": "밴드 게시글 저장 / 재시도"
+  },
+  "ui_stop": {
+    "message": "중지"
+  },
+  "ui_save_progress": {
+    "message": "저장 진행"
+  },
+  "ui_preparing": {
+    "message": "준비 중"
+  },
+  "ui_band_text_is_saved_as_txt_web_videos_are_saved_as_mp4_webm_or_hls": {
+    "message": "밴드 본문은 TXT로 저장합니다. 웹 영상은 직접 파일(MP4·WebM) 또는 HLS(MPEG-TS) 형식으로 저장합니다."
+  },
+  "ui_sign_in_to_band_and_open_the_posts_you_want_to_save": {
+    "message": "밴드에 로그인한 후 저장할 게시글을 탭으로 열어 주세요."
+  },
+  "ui_checking_posts": {
+    "message": "게시글 확인 중"
+  },
+  "ui_list_ready": {
+    "message": "목록 준비 완료"
+  },
+  "ui_could_not_load_the_list": {
+    "message": "목록 읽기 실패"
+  },
+  "ui_save_folder_selected": {
+    "message": "저장 폴더 설정 완료"
+  },
+  "ui_stopping": {
+    "message": "중지 처리 중…"
+  },
+  "ui_select_posts_to_save": {
+    "message": "게시글을 선택해 주세요."
+  },
+  "ui_choose_a_save_folder_first": {
+    "message": "먼저 저장 폴더를 선택해 주세요."
+  },
+  "ui_check_the_save_dates": {
+    "message": "저장 날짜를 확인해 주세요."
+  },
+  "ui_write_permission_for_the_selected_folder_is_required": {
+    "message": "선택 폴더의 쓰기 권한이 필요합니다."
+  },
+  "ui_saving_was_stopped": {
+    "message": "사용자가 저장을 중지했습니다."
+  },
+  "ui_open_a_tab_containing_a_video": {
+    "message": "영상이 있는 웹사이트를 탭으로 열어 주세요."
+  },
+  "ui_checking_site_access_allow_it_if_your_browser_asks": {
+    "message": "사이트 접근을 확인 중입니다. 브라우저가 요청하면 허용해 주세요."
+  },
+  "ui_allow_site_access_to_find_videos_in_the_tab": {
+    "message": "탭에서 영상을 찾으려면 사이트 접근을 허용해 주세요."
+  },
+  "ui_the_tab_url_changed_refresh_the_tab_list": {
+    "message": "탭 주소가 변경되었습니다. 탭 목록을 새로고침하세요."
+  },
+  "ui_drm_videos_are_not_supported": {
+    "message": "DRM 영상은 지원하지 않습니다."
+  },
+  "ui_no_video_url_was_found_briefly_play_it_in_the_source_tab_and_try": {
+    "message": "영상 주소가 아직 없습니다. 원본 탭에서 잠깐 재생한 뒤 다시 찾으세요."
+  },
+  "ui_video_server_access_was_not_allowed": {
+    "message": "영상 서버 접근이 허용되지 않았습니다."
+  },
+  "ui_video_server_access_allowed": {
+    "message": "영상 서버 접근이 허용되었습니다."
+  },
+  "ui_allow_video_server_access_to_save": {
+    "message": "영상 서버 접근을 허용해야 저장할 수 있습니다."
+  },
+  "ui_connecting_to_the_video": {
+    "message": "영상에 연결 중…"
+  },
+  "ui_allow_write_access_to_the_save_folder": {
+    "message": "저장 폴더 쓰기를 허용해 주세요."
+  },
+  "ui_browser_downloads_video_downloader_change_the_location_in_browser": {
+    "message": "브라우저 다운로드 폴더 / 동영상 다운로더 — 실제 위치는 브라우저 다운로드 설정에서 변경하세요."
+  },
+  "ui_saving_under_the_browser_downloads_folder": {
+    "message": "브라우저 다운로드 폴더로 저장합니다."
+  },
+  "ui_browser_download_permission_is_required": {
+    "message": "브라우저 다운로드 권한이 필요합니다."
+  },
+  "ui_an_update_is_required_reload_vidpickx_on_the_brave_extensions_pag": {
+    "message": "업데이트 적용이 필요합니다. Brave 확장 프로그램 관리 화면에서 VidPickX의 새로고침 버튼을 누른 뒤 다시 시도하세요."
+  },
+  "ui_the_browser_download_was_interrupted": {
+    "message": "브라우저 다운로드가 중단되었습니다."
+  },
+  "ui_allow_photo_servers": {
+    "message": "사진 서버 허용"
+  },
+  "ui_posts_with_photos_require_photo_server_access_keep_this_screen_an": {
+    "message": "사진이 있는 게시글은 사진 서버 허용이 필요합니다. 저장 중에는 이 화면과 원본 탭을 열어 두세요."
+  },
+  "ui_photo_server_access_allowed": {
+    "message": "사진 서버 접근이 허용되었습니다."
+  },
+  "ui_photo_server_access_is_required": {
+    "message": "사진 서버 접근이 필요합니다."
+  },
+  "ui_select_allow_photo_servers_first": {
+    "message": "먼저 사진 서버 허용을 눌러 주세요."
+  },
+  "ui_access_to_video_segment_and_key_servers_is_required_select_save_w": {
+    "message": "영상 조각과 키 서버의 접근 허용이 필요합니다. 웹 영상 저장을 다시 누르면 필요한 서버를 함께 요청합니다."
+  },
+  "ui_the_video_list_changed_refresh_the_list": {
+    "message": "영상 구성이 변경되었습니다. 목록을 다시 불러오세요."
+  },
+  "ui_no_supported_band_mp4_url_was_found": {
+    "message": "지원되는 밴드 MP4 주소가 없습니다."
+  },
+  "ui_unsupported_hls_encryption_or_drm": {
+    "message": "지원되지 않는 HLS 암호화 또는 DRM입니다."
+  },
+  "ui_this_hls_segment_format_is_not_supported": {
+    "message": "이 HLS 조각 형식은 지원하지 않습니다."
+  },
+  "ui_only_completed_hls_videos_are_supported_separate_audio_tracks_are": {
+    "message": "종료된 HLS 영상만 저장할 수 있습니다. 별도 오디오 트랙은 지원하지 않습니다."
+  },
+  "ui_the_video_format_or_file_size_is_invalid": {
+    "message": "영상 형식 또는 파일 크기가 올바르지 않습니다."
+  },
+  "ui_video_server_response_http": {
+    "message": "영상 서버 응답 HTTP"
+  },
+  "ui_video_url_request_timed_out_try_again": {
+    "message": "영상 주소 요청 시간 초과. 다시 시도하세요."
+  },
+  "ui_before_saving": {
+    "message": "저장 전"
+  },
+  "ui_no_posts_selected": {
+    "message": "선택된 게시글 없음"
+  },
+  "ui_keep_the_source_tab_open_while_saving": {
+    "message": "저장 중에는 원본 탭을 열어 두세요."
+  },
+  "ui_website_tab": {
+    "message": "웹사이트 탭"
+  },
+  "ui_detected_videos": {
+    "message": "찾은 영상"
+  },
+  "ui_save_filename": {
+    "message": "저장 파일명"
+  },
+  "ui_could_not_confirm_the_post_save_result": {
+    "message": "게시글 저장 결과를 확인하지 못했습니다."
+  },
+  "progress_quality_error_prefix": {
+    "message": "화질 확인 실패: "
+  },
+  "progress_saving_file_prefix": {
+    "message": "파일 저장 중 · "
+  },
+  "progress_media_count": {
+    "message": "영상 $arg1$개 · 사진 $arg2$개를 찾았습니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "progress_best_quality": {
+    "message": "최고 화질 ($arg1$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_youtube_limited": {
+    "message": "YouTube: 분리된 영상·음성 및 서명 변환이 필요한 형식은 아직 지원하지 않습니다."
+  },
+  "progress_post_video_count": {
+    "message": "$arg1$개 게시글 · $arg2$개 영상",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "progress_selection_count": {
+    "message": "$arg1$개 게시글 · 동영상 $arg2$개 · 사진 $arg3$개 선택",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "progress_video_url_count": {
+    "message": "$arg1$개 영상 주소를 찾았습니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_allow_server_suffix": {
+    "message": " 저장 전에 영상 서버를 허용하세요."
+  },
+  "progress_remembered_folder": {
+    "message": "저장 폴더: $arg1$ (기억된 위치)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_chosen_folder": {
+    "message": "저장 폴더: $arg1$ (선택한 위치 아래에 연도 / 수업 폴더 생성)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_hls_progress": {
+    "message": "HLS 조각 $arg1$ 저장 중",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_mb_progress": {
+    "message": "$arg1$ 저장 중",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_saved_file": {
+    "message": "저장 완료: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_http_error": {
+    "message": "영상 서버 응답 HTTP $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_allow_additional_server": {
+    "message": "추가 영상 서버 $arg1$을 허용한 뒤 다시 저장하세요.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_post_metadata": {
+    "message": "게시: $arg1$ · 영상 $arg2$개 · 사진 $arg3$개 · $arg4$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      },
+      "arg4": {
+        "content": "$4"
+      }
+    }
+  },
+  "progress_saving_photo": {
+    "message": "사진 저장 중: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_checking_url": {
+    "message": "주소 확인: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_saving_name": {
+    "message": "저장 중: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_band_done": {
+    "message": "처리 완료 · 영상 저장 $arg1$ · 기존 $arg2$ · 실패 $arg3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "progress_band_partial_failed": {
+    "message": "부분 실패 · 영상 저장 $arg1$ · 기존 $arg2$ · 실패 $arg3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "progress_band_failed": {
+    "message": "실패 · 영상 저장 $arg1$ · 기존 $arg2$ · 실패 $arg3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "progress_band_stopped": {
+    "message": "중지됨 · 영상 저장 $arg1$ · 기존 $arg2$ · 실패 $arg3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "extensionDescription": {
+    "message": "밴드 게시글과 웹 동영상(MP4, WebM, HLS)을 지정 폴더에 저장합니다."
+  },
+  "languageAuto": {
+    "message": "자동"
+  },
+  "ui_background_connection": {
+    "message": "백그라운드 작업에 연결하지 못했습니다."
+  },
+  "ui_saved": {
+    "message": "저장 완료"
+  },
+  "ui_band_no_response": {
+    "message": "밴드 탭에서 응답이 없습니다."
+  },
+  "ui_saving": {
+    "message": "저장 중"
+  },
+  "ui_site_permission": {
+    "message": "브라우저 확장 프로그램 설정에서 이 사이트의 접근을 허용해 주세요."
+  },
+  "ui_quality_unavailable": {
+    "message": "선택한 화질이 더 이상 제공되지 않습니다. 화질 목록을 다시 읽어 주세요."
+  },
+  "ui_failed": {
+    "message": "실패"
+  },
+  "ui_stopped": {
+    "message": "중지됨"
+  },
+  "ui_done": {
+    "message": "처리 완료"
+  },
+  "ui_partial_failed": {
+    "message": "부분 실패"
+  },
+  "ui_source_tab_missing": {
+    "message": "원본 탭을 찾을 수 없습니다."
+  },
+  "ui_source_tab_reloaded": {
+    "message": "원본 탭을 새로고침했습니다. 로딩이 끝나면 다시 분석하세요."
+  },
+  "ui_quality_unknown": {
+    "message": "화질을 확인할 수 없습니다."
+  },
+  "ui_start_failed": {
+    "message": "다운로드 작업을 시작할 수 없습니다."
+  },
+  "ui_download": {
+    "message": "다운로드"
+  },
+  "ui_background_continue": {
+    "message": "팝업을 닫은 후에도 다운로드를 계속합니다."
+  },
+  "ui_invalid_download_url": {
+    "message": "잘못된 다운로드 주소입니다."
+  },
+  "ui_unsupported_action": {
+    "message": "지원되지 않는 작업입니다."
+  },
+  "ui_unsupported_video_url": {
+    "message": "지원되지 않는 영상 주소입니다."
+  },
+  "ui_not_hls": {
+    "message": "HLS 재생 목록이 아닙니다."
+  },
+  "ui_unsupported_init": {
+    "message": "초기화 조각 주소 또는 바이트 범위를 지원하지 않습니다."
+  },
+  "ui_init_requires_iv": {
+    "message": "암호화된 초기화 조각에는 IV가 필요합니다."
+  },
+  "ui_invalid_hls_encryption_attributes": {
+    "message": "HLS 암호화 속성이 올바르지 않습니다."
+  },
+  "ui_invalid_iv": {
+    "message": "HLS 초기화 벡터가 올바르지 않습니다."
+  },
+  "ui_playlist_depth": {
+    "message": "HLS 재생 목록 연결이 너무 깊습니다."
+  },
+  "ui_invalid_sequence": {
+    "message": "HLS 시퀀스 값이 올바르지 않습니다."
+  },
+  "ui_invalid_aes_key": {
+    "message": "HLS AES-128 키 길이가 올바르지 않습니다."
+  },
+  "ui_mixed_hls": {
+    "message": "TS와 MP4가 혼합된 HLS입니다."
+  },
+  "ui_init_changed": {
+    "message": "초기화 정보가 변경되는 MP4는 지원하지 않습니다."
+  },
+  "ui_invalid_mp4_init": {
+    "message": "MP4 초기화 조각이 올바르지 않습니다."
+  },
+  "ui_incomplete_video": {
+    "message": "완전한 영상 파일 응답을 받지 못했습니다."
+  },
+  "ui_band_url_rejected": {
+    "message": "허용된 밴드 MP4 주소가 아닙니다."
+  },
+  "ui_idle_timeout": {
+    "message": "60초 동안 수신이 없어 중단했습니다. 재시도하세요."
+  },
+  "ui_empty_video": {
+    "message": "빈 영상 응답입니다."
+  },
+  "ui_not_mp4": {
+    "message": "MP4 응답이 아닙니다."
+  },
+  "ui_save_stopped": {
+    "message": "저장 중지"
+  },
+  "ui_invalid_mp4": {
+    "message": "정상 MP4 파일이 아닙니다."
+  },
+  "ui_size_mismatch": {
+    "message": "다운로드 크기가 일치하지 않습니다. 재시도하세요."
+  },
+  "ui_temporary_storage": {
+    "message": "이 브라우저는 대체 저장 기능에 필요한 임시 저장소를 지원하지 않습니다."
+  },
+  "ui_unsupported_image": {
+    "message": "지원되지 않는 이미지 형식입니다."
+  },
+  "ui_image_download_size_limit": {
+    "message": "이미지 다운로드 크기 제한을 초과했습니다."
+  },
+  "ui_image_incomplete_response": {
+    "message": "완전한 이미지 파일 응답을 받지 못했습니다."
+  },
+  "ui_direct_stage_failed": {
+    "message": "영상 임시 저장에 실패했습니다. 브라우저 저장 공간을 확인하세요."
+  },
+  "ui_direct_stage_unsupported": {
+    "message": "이 브라우저는 영상 임시 저장소를 지원하지 않습니다."
+  },
+  "ui_empty_image": {
+    "message": "이미지가 비어 있습니다."
+  },
+  "ui_open_band_post": {
+    "message": "밴드 게시글 상세 화면을 열어 주세요."
+  },
+  "ui_post_changed": {
+    "message": "탭의 게시글이 변경되었습니다. 목록을 다시 불러오세요."
+  },
+  "ui_body_missing": {
+    "message": "본문을 찾지 못했습니다. 로그인 및 로딩 상태를 확인하세요."
+  },
+  "ui_invalid_video_index": {
+    "message": "영상 번호가 올바르지 않습니다."
+  },
+  "ui_video_expired": {
+    "message": "제한되거나 만료된 영상입니다."
+  },
+  "ui_band_structure_changed": {
+    "message": "밴드 영상 구조가 변경되었습니다. 확장 프로그램 업데이트가 필요합니다."
+  },
+  "ui_video_url_function": {
+    "message": "영상 주소 요청 기능을 찾지 못했습니다."
+  },
+  "ui_no_downloadable_video": {
+    "message": "다운로드 가능한 영상이 없습니다."
+  },
+  "ui_band_info_failed": {
+    "message": "밴드에서 영상 정보를 가져오지 못했습니다."
+  },
+  "ui_post_date_missing": {
+    "message": "게시 날짜를 읽지 못했습니다. 날짜를 지정하세요."
+  },
+  "ui_class_date_missing": {
+    "message": "수업 날짜 없음: 게시 날짜를 사용합니다."
+  },
+  "ui_body_date_invalid": {
+    "message": "본문 날짜가 올바르지 않아 게시 날짜를 사용합니다."
+  },
+  "ui_weekday_mismatch": {
+    "message": "본문 요일과 날짜 불일치: 확인 필요"
+  },
+  "ui_save_date_check": {
+    "message": "저장 날짜를 확인하세요."
+  },
+  "progress_band_read_fail_count": {
+    "message": "$arg1$개 게시글 · $arg2$개 영상 · 읽기 실패 $arg3$개",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "progress_photo_number": {
+    "message": "사진 $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_quality_label": {
+    "message": "최고 화질 ($arg1$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_site_host_permission": {
+    "message": "브라우저 확장 프로그램 설정에서 $arg1$ 접근을 허용해 주세요.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "progress_youtube_tab_skipped": {
+    "message": "$arg1$개 YouTube 탭을 분석하지 못했습니다. 해당 탭의 사이트 접근을 허용해 주세요.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_full_host_access": {
+    "message": "모든 HTTP/HTTPS 사이트 접근 허용"
+  },
+  "ui_host_access_hint": {
+    "message": "기본은 사이트별 권한입니다. 전체 접근은 선택 사항이며 미디어 보안 검사는 계속 적용됩니다."
+  },
+  "ui_pending_hosts": {
+    "message": "추가 미디어 사이트 권한이 필요합니다."
+  },
+  "ui_allow_listed_hosts": {
+    "message": "표시된 사이트 허용"
+  },
+  "ui_full_host_mode": {
+    "message": "전체 사이트 접근 모드"
+  },
+  "ui_partial_host_mode": {
+    "message": "일부 전체 사이트 권한이 남아 있습니다."
+  },
+  "ui_selective_host_mode": {
+    "message": "사이트별 접근 모드"
+  },
+  "ui_retry_after_grant": {
+    "message": "표시된 사이트를 허용한 후 다시 시도하세요."
+  },
+  "ui_site_denied": {
+    "message": "사이트 접근이 거절되었습니다."
+  },
+  "ui_grant_source": {
+    "message": "다시 분석을 눌러 원본 사이트를 허용하세요."
+  },
+  "ui_site_granted": {
+    "message": "사이트 권한을 확인했습니다. 저장 또는 분석을 다시 실행하세요."
+  },
+  "ui_private_error": {
+    "message": "작업 처리 중 오류가 발생했습니다. 다시 시도하세요."
+  },
+  "ui_post_saved": {
+    "message": "본문 저장 완료"
+  },
+  "ui_image_saved": {
+    "message": "사진 저장 완료"
+  },
+  "ui_video_saved": {
+    "message": "영상 저장 완료"
+  },
+  "ui_media_job_processed": {
+    "message": "미디어 저장 작업 처리 완료"
+  },
+  "ui_hls_response_size_limit": {
+    "message": "HLS 응답 크기가 지원 한도를 초과했습니다."
+  },
+  "ui_delivery_uncertain": {
+    "message": "최종 파일 저장 여부를 확인할 수 없습니다. 저장 폴더를 확인한 후 다시 시도하세요."
+  },
+  "ui_reselect_quality": {
+    "message": "화질을 다시 선택하세요."
+  },
+  "ui_save_not_confirmed": {
+    "message": "파일 저장 완료를 확인하지 못했습니다."
+  },
+  "ui_confirming_final_save": {
+    "message": "최종 파일 저장 확인 중…"
+  },
+  "ui_processing_stream": {
+    "message": "영상 스트림 처리 중…"
+  },
+  "ui_current_phase": {
+    "message": "현재 단계"
+  },
+  "ui_native_missing_help": {
+    "message": "Native 연결을 찾을 수 없습니다. Native 설치 메뉴에서 등록을 확인하세요."
+  },
+  "ui_native_forbidden_help": {
+    "message": "Native 연결이 거부되었습니다. 확장 ID와 Native 등록을 확인하세요."
+  },
+  "ui_native_disconnected_help": {
+    "message": "Native 연결이 종료되었습니다. Native 설치 및 실행 환경을 확인하세요."
+  },
+  "ui_native_node_help": {
+    "message": "Node.js 22 이상이 필요합니다. Native 설치 메뉴에서 실행 환경을 확인하세요."
+  },
+  "ui_native_ytdlp_help": {
+    "message": "검토된 yt-dlp 버전이 필요합니다. Native 설치 메뉴에서 의존성을 확인하세요."
+  },
+  "ui_native_ffmpeg_help": {
+    "message": "FFmpeg 무결성 확인에 실패했습니다. 검토된 설치 패키지를 확인하세요."
+  },
+  "ui_native_dependency_help": {
+    "message": "Native 의존성을 사용할 수 없습니다. Native 설치 메뉴에서 실행 환경을 확인하세요."
+  },
+  "ui_saving_photo_phase": {
+    "message": "사진 저장 중"
+  },
+  "progress_receiving_bytes_prefix": {
+    "message": "영상 데이터 수신 중 · "
+  },
+  "progress_transferring_file_prefix": {
+    "message": "파일 전송 중 · "
+  },
+  "progress_current_phase_percent": {
+    "message": "현재 단계 $value$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_native_processing_timeout": {
+    "message": "Native 파일 전송 응답 시간이 초과되었습니다."
+  },
+  "ui_native_invalid_size": {
+    "message": "Native 영상 파일 크기가 올바르지 않습니다."
+  },
+  "ui_native_incomplete_file": {
+    "message": "Native 영상 파일이 불완전합니다."
+  },
+  "ui_native_file_operation_failed": {
+    "message": "Native 파일 처리에 실패했습니다."
+  },
+  "ui_native_operation_failed": {
+    "message": "Native 작업 처리에 실패했습니다."
+  },
+  "progress_confirmed_results": {
+    "message": "확인된 결과 · 저장 $completed$ · 기존 $skipped$ · 실패 $failed$",
+    "placeholders": {
+      "completed": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      },
+      "failed": {
+        "content": "$3"
+      }
+    }
+  },
+  "ui_save_location_short": {
+    "message": "저장 위치"
+  },
+  "ui_select_save_folder_short": {
+    "message": "저장 폴더를 선택하세요."
+  },
+  "ui_browser_download_folder_short": {
+    "message": "브라우저 다운로드 폴더"
+  },
+  "ui_selected_folder_short": {
+    "message": "저장 폴더: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "ui_launch_short": {
+    "message": "실행"
+  },
+  "ui_tab_short": {
+    "message": "탭"
+  },
+  "ui_all_sites_access_label": {
+    "message": "모든 사이트 접근 허용"
+  },
+  "ui_host_access_tooltip": {
+    "message": "기본은 사이트별 권한입니다. 전체 HTTP/HTTPS 접근은 선택 사항이며 미디어 보안 검사는 계속 적용됩니다."
+  },
+  "ui_media_unverified_badge": {
+    "message": "미확인"
+  },
+  "ui_media_server_address": {
+    "message": "서버 주소"
+  },
+  "ui_language_selector_label": {
+    "message": "언어"
+  }
+}
